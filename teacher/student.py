@@ -1,0 +1,10 @@
+
+    print(f"Name        : {name}")
+    print(f"Address     : {address}")
+    print(f"Subject     : {subject}")
+    print(f"Course Code : {course_code}")
+name = input("Enter teacher name: ")
+address = input("Enter teacher address: ")
+subject = input("Enter subject: ")
+course_code = input("Enter course code: ")
+print_teacher_details(name, address, subject, course_code)
