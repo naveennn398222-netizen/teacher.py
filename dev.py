@@ -1,3 +1,10 @@
 a = float(input("Enter first number: "))
 b = float(input("Enter second number: "))
 print("Addition:", a+b)
+print("difference:", a-b)
+print("product:", a*b)
+print("division:", a/b)
+if(b=0)
+    print("it cant ne division by zero")
+else
+    print("it can be division ")
